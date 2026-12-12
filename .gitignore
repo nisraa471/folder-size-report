@@ -1,0 +1,9 @@
+# Output
+*.json
+TestResults/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
